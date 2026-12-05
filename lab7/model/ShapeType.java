@@ -1,3 +1,5 @@
+package model;
+
 public enum ShapeType {
 
     CIRCLE("Круг", "Фигура с круглой формой"),
