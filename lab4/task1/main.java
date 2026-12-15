@@ -1,6 +1,3 @@
-
-package bankaccount;
-
 import java.math.BigDecimal;
 
 public class Main {
